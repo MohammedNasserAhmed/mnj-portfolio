@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Abstract neural network visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc2MjQxMjM3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "project-2",
+      "description": "Data points floating in a 3D space",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRhJTIwdmlzdWFsaXphdGlvbnxlbnwwfHx8fDE3NjI1MTg1NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "project-3",
+      "description": "A robotic hand interacting with a digital interface",
+      "imageUrl": "https://images.unsplash.com/photo-1655393001768-d946c97d6fd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb2JvdGljcyUyMEFJfGVufDB8fHx8MTc2MjUyMjM0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robotics AI"
+    },
+    {
+      "id": "animation-1",
+      "description": "Animated graph showing data trends",
+      "imageUrl": "https://images.unsplash.com/photo-1681392841332-63de1b3fce46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGF0YSUyMGFuaW1hdGlvbnxlbnwwfHx8fDE3NjI1MjM2NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data animation"
+    },
+    {
+      "id": "animation-2",
+      "description": "Flow of particles representing an algorithm",
+      "imageUrl": "https://images.unsplash.com/photo-1760239037245-a372db8630f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbGdvcml0aG0lMjB2aXN1YWxpemF0aW9ufGVufDB8fHx8MTc2MjUyMzY1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "algorithm visualization"
+    },
+    {
+      "id": "animation-3",
+      "description": "Geometric shapes transforming",
+      "imageUrl": "https://images.unsplash.com/photo-1663867147824-5be55aa3fed2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGFuaW1hdGlvbnxlbnwwfHx8fDE3NjI0ODM1MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract animation"
+    },
+    {
+      "id": "hero-bg",
+      "description": "Abstract background with floating geometric shapes",
+      "imageUrl": "https://images.unsplash.com/photo-1671716784499-a3d26826d844?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc2MjQzMzQzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract background"
+    }
+  ]
 }
