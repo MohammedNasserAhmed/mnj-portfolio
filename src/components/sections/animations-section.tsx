@@ -24,8 +24,8 @@ export function AnimationsSection() {
         className="w-full"
       >
         <CarouselContent>
-          {animations.map((animation, index) => (
-            <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+          {animations.map((animation) => (
+            <CarouselItem key={animation.id} className="md:basis-1/2 lg:basis-1/3">
               <div className="p-1">
                 <Card className="overflow-hidden h-full flex flex-col">
                   {animation.image && (
